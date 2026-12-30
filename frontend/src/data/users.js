@@ -1,0 +1,82 @@
+export const users = [
+  {
+    id: 1,
+    name: "Aisha",
+    category: "Coding",
+    teach: "React",
+    learn: "UI Design",
+    image: "https://i.pravatar.cc/150?img=45",
+  },
+  {
+    id: 2,
+    name: "Rahul",
+    category: "Music",
+    teach: "Guitar",
+    learn: "Photography",
+    image: "https://i.pravatar.cc/150?img=12",
+  },
+  {
+    id: 3,
+    name: "Sara",
+    category: "Cooking",
+    teach: "Italian Cooking",
+    learn: "Fitness",
+    image: "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    id: 4,
+    name: "Fathima",
+    category: "Marketing",
+    teach: "Instagram Marketing",
+    learn: "Graphic Design",
+    image: "https://i.pravatar.cc/150?img=20"
+  },
+  {
+    id: 5,
+    name: "Daniel",
+    category: "Design",
+    teach: "UI/UX Design",
+    learn: "React",
+    image: "https://i.pravatar.cc/150?img=52", 
+  },
+  {
+    id: 6,
+    name: "Maya",
+    category: "Photography",
+    teach: "Portrait Photography",
+    learn: "Video Editing",
+    image: "https://i.pravatar.cc/150?img=25", 
+  },
+  {
+    id: 7,
+    name: "Ahmed",
+    category: "Language",
+    teach: "English Speaking",
+    learn: "Spanish",
+    image: "https://i.pravatar.cc/150?img=60", 
+  },
+  {
+    id: 8,
+    name: "Priya",
+    category: "Fitness",
+    teach: "Yoga",
+    learn: "Healthy Cooking",
+    image: "https://i.pravatar.cc/150?img=16" 
+  },
+  {
+    id: 9,
+    name: "Leo",
+    category: "AI",
+    teach: "Machine Learning",
+    learn: "Public Speaking",
+    image: "https://i.pravatar.cc/150?img=58",  
+  },
+  {
+    id: 10,
+    name: "Nina",
+    category: "Coding",
+    teach: "JavaScript",
+    learn: "Marketing",
+    image: "https://i.pravatar.cc/150?img=30", 
+  },
+];
